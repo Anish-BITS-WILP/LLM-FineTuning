@@ -1,0 +1,15 @@
+requests
+pymupdf
+langdetect
+pandas
+pyarrow
+matplotlib
+torch
+transformers
+datasets
+peft
+trl
+accelerate
+bitsandbytes; sys_platform == "linux"
+jupyter
+nbconvert

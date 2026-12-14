@@ -1,0 +1,15 @@
+# Source data: re-download with `python3 download.py`
+raw_pdfs/
+
+# Environment and generated artifacts (recreated by running the notebook)
+venv/
+cpt_model/
+cpt_checkpoints/
+qlora_adapter_*/
+*.parquet
+.ipynb_checkpoints/
+.DS_Store
+
+# Not part of the code repo
+LLM.docx
+LLM.backup.ipynb
