@@ -5,6 +5,7 @@ FILES
   LLM.ipynb          Main notebook (Steps 1-5 and B1-B3, plus optional multi-adapter demo)
   LLM.backup.ipynb   Original notebook before the rewrite (can be deleted)
   LLM.docx           The assignment brief
+  setup_gpu_vm.sh    One-shot setup and pre-flight checks for the GPU VM
   download.py        Fetches the AWS PDFs into raw_pdfs/ (the notebook calls it automatically if raw_pdfs/ is empty)
   raw_pdfs/          The 16 source PDFs
   requirements.txt   Python dependencies
@@ -27,6 +28,9 @@ RUN MODES - one switch in the config cell of LLM.ipynb
                              question-rewriting step of the instruction dataset.
 
 HOW TO RUN ON THE GPU LAB
+  FASTEST: after cloning, run  bash setup_gpu_vm.sh  (pre-flight checks, venv, torch, packages, kernel,
+  verification, PDFs and model download in one go; --check-only to just check). Then skip to step 3.
+  Manual steps:
   1. Get LLM.ipynb, download.py and requirements.txt onto the machine (git clone is fine;
      raw_pdfs/ is NOT needed - the notebook downloads the PDFs if the folder is empty)
      (do not copy venv/).
