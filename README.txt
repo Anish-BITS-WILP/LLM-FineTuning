@@ -28,8 +28,9 @@ RUN MODES - one switch in the config cell of LLM.ipynb
                              question-rewriting step of the instruction dataset.
 
 HOW TO RUN ON THE GPU LAB
-  FASTEST: after cloning, run  bash setup_gpu_vm.sh  (pre-flight checks, venv, torch, packages, kernel,
-  verification, PDFs and model download in one go; --check-only to just check). Then skip to step 3.
+  FASTEST: after every login:  git pull && bash setup_gpu_vm.sh  (pre-flight checks, strict per-library check, installs only what is
+  missing or broken, reusing libraries already in the pod, verification, PDFs and model download; --check-only to just check). It does not run the
+  notebook. Then open LLM.ipynb, pick the "Python (llmenv)" kernel (it switches GPU mode on) and Run All.
   Manual steps:
   1. Get LLM.ipynb, download.py and requirements.txt onto the machine (git clone is fine;
      raw_pdfs/ is NOT needed - the notebook downloads the PDFs if the folder is empty)

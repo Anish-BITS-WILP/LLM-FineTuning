@@ -1,5 +1,5 @@
 requests
-pymupdf
+pymupdf<2
 langdetect
 pandas
 pyarrow
@@ -11,5 +11,3 @@ peft
 trl
 accelerate
 bitsandbytes; sys_platform == "linux"
-jupyter
-nbconvert
